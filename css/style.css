@@ -1,0 +1,52 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  color: #222;
+}
+
+/* Container utama */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Judul */
+.title {
+  text-align: center;
+  margin-bottom: 60px;
+  font-weight: normal;
+  letter-spacing: 0.5px;
+}
+
+/* Setiap kenangan */
+.memory {
+  margin-bottom: 80px; /* ini kunci UX */
+}
+
+/* Media */
+.memory img,
+.memory video {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Teks penjelasan */
+.caption {
+  margin-top: 16px;
+  line-height: 1.8;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Ending */
+.ending {
+  margin-top: 100px;
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  line-height: 1.8;
+}
